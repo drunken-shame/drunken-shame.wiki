@@ -2,3 +2,5 @@
 * http://themindunleashed.org/2015/03/study-shows-marijuana-114-times-safer-than-drinking-alcohol.html
 * [6630507](http://patent-6630507.tk/)
 * http://www.sobur.co/marijuana-hangover/
+* http://www.rollingstone.com/politics/news/five-reasons-cops-want-to-legalize-marijuana-20130627
+* [Cannabis Facts](http://operation420.net/forum/viewtopic.php?f=24&t=1306)
